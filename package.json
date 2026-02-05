@@ -2,7 +2,7 @@
   "name": "psychedelic-lsd-theme",
   "displayName": "LSD",
   "description": "A high contrast, vibrant and lucid theme for VSCode.",
-  "version": "1.1.1",
+  "version": "1.1.4",
   "icon": "./assets/icon.png",
   "publisher": "aryan0000",
   "engines": {
@@ -53,7 +53,7 @@
   "license": "MIT",
   "author": {
     "name": "Aryan Anand",
-    "url": "https://github.com/aryann-anand"
+    "url": "https://heyaryan.xyz/"
   },
   "homepage": "https://github.com/aryann-anand/lsd",
   "bugs": {
