@@ -3,7 +3,7 @@
 > A high contrast, vibrant and lucid theme for VSCode.
 
 
-v1.1.3
+v1.1.6
 
 ## 🎨 LSD Preview
 
