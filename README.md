@@ -3,26 +3,32 @@
 > A high contrast, vibrant and lucid theme for VSCode.
 
 
-v1.1.6
+v1.2.0
 
 ## 🎨 LSD Preview
 
 Quick glimpse of how the LSD theme transforms your editor:
 
 ![Demo 1](./assets/demo1.png)
-![Demo 2](./assets/demo3.png)
-![Demo 3](./assets/demo2.png)
+![Demo 2](./assets/demo2.png)
+![Demo 3](./assets/demo3.png)
 
 ## ✨ Features
 
-- **Pitch Black Background** - Minimalist aesthetic with a true black (#000000) editor background
-- **Vibrant Neon Colors** - Psychedelic color palette featuring:
-  - Bright magenta (#ffa5e9)
-  - Cyan glow (#40fdda)
-  - Electric green (#52ff89)
-  - Neon orange (#ffb85c)
-  - And more vibrant hues
-- **High Contrast** - Carefully tuned colors for maximum readability and visual impact
+- **Pitch Black Background** - True black (`#000000`) editor, side bar, panel and status bar
+- **Vibrant Neon Syntax Palette**
+  | Colour | Hex | Used for |
+  |---|---|---|
+  | Neon orange | `#ffb85c` | keywords, storage, operators, regex |
+  | Mint green | `#32feaf` | types, classes, namespaces, control flow |
+  | Hot pink | `#ff90e4` | variables, properties, HTML tags, JSON keys |
+  | Lavender | `#af8bff` | functions and method calls, decorators |
+  | Coral | `#ff8888` | constants, parameters |
+  | Ice cyan | `#aaefff` | strings |
+  | Gold | `#e3a855` | numbers |
+  | Khaki italic | `#e3d494` | comments |
+- **Neon UI Accents** - pink (`#ffa5e9`) badges and links, green (`#52ff89`) active tab and line number, cyan (`#40fdda`) highlights
+- **High Contrast Layout** - bright separators between the side bars, editor groups and panel, a clearly visible scrollbar, and a cyan focus ring for keyboard navigation
 - **Semantic Highlighting** - Full semantic token color support for modern language features
 - **Comprehensive Coverage** - Optimized colors for:
   - Syntax highlighting
